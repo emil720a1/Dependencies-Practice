@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "TnnaJTS/rCU=",
+  "success": true,
+  "projectFilePath": "/Users/mcaleg2006/RiderProjects/Dependencies/ConsoleApp1/ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "/Users/mcaleg2006/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.0/microsoft.extensions.dependencyinjection.9.0.0.nupkg.sha512",
+    "/Users/mcaleg2006/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.0/microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
